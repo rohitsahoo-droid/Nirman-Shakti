@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nirman Shakti Mobile App Prototype</title>
+  <meta name="description" content="Mobile app prototype for Nirman Shakti workers and customers.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="app-body">
+  <header class="app-topbar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">NS</span>
+      <span>
+        <strong>Nirman Shakti</strong>
+        <small>Mobile prototype</small>
+      </span>
+    </a>
+    <a class="secondary-action small-action" href="index.html">Website</a>
+  </header>
+
+  <main class="prototype-shell">
+    <aside class="screen-picker" aria-label="Mobile app screens">
+      <div class="picker-group">
+        <span>Worker side</span>
+        <button class="screen-button is-active" type="button" data-screen="worker-onboarding">Registration</button>
+        <button class="screen-button" type="button" data-screen="worker-dashboard">Dashboard</button>
+        <button class="screen-button" type="button" data-screen="worker-rank">Rank profile</button>
+        <button class="screen-button" type="button" data-screen="worker-feed">Job feed</button>
+        <button class="screen-button" type="button" data-screen="worker-wallet">Wallet</button>
+      </div>
+      <div class="picker-group">
+        <span>Customer side</span>
+        <button class="screen-button" type="button" data-screen="customer-home">Home</button>
+        <button class="screen-button" type="button" data-screen="customer-discovery">Discovery</button>
+        <button class="screen-button" type="button" data-screen="customer-booking">Booking</button>
+        <button class="screen-button" type="button" data-screen="customer-tracking">Tracking</button>
+        <button class="screen-button" type="button" data-screen="customer-review">Review</button>
+      </div>
+    </aside>
+
+    <section class="phone-stage" aria-label="Phone prototype">
+      <div class="phone-frame">
+        <div class="phone-status">
+          <span>9:41</span>
+          <span class="offline-pill">Offline ready</span>
+          <span>5G</span>
+        </div>
+
+        <div class="phone-screen">
+          <section class="app-screen is-active" data-app-screen="worker-onboarding">
+            <div class="screen-header">
+              <span class="mini-icon">ID</span>
+              <div>
+                <h1>Register</h1>
+                <p>Aadhaar + selfie verification</p>
+              </div>
+            </div>
+
+            <div class="language-choice" aria-label="Language selection">
+              <button type="button" class="is-active">Hindi</button>
+              <button type="button">Bengali</button>
+              <button type="button">English</button>
+            </div>
+
+            <label class="app-field">
+              <span>Aadhaar number</span>
+              <input type="text" placeholder="XXXX XXXX XXXX">
+            </label>
+
+            <button class="app-action secondary" type="button">
+              <span aria-hidden="true">DL</span>
+              Link DigiLocker
+            </button>
+
+            <div class="selfie-panel">
+              <div class="selfie-circle">FACE</div>
+              <button class="app-action" type="button">Capture selfie</button>
+            </div>
+
+            <button class="app-action primary" type="button">Start verification</button>
+          </section>
+
+          <section class="app-screen" data-app-screen="worker-dashboard">
+            <div class="worker-profile-head">
+              <img src="assets/worker-sushila.png" alt="Sushila Devi profile">
+              <div>
+                <span>Good morning</span>
+                <h1>Sushila Devi</h1>
+                <strong class="rank-badge gold">Gold</strong>
+              </div>
+            </div>
+
+            <div class="progress-widget">
+              <div><span>Rank progress</span><strong>72%</strong></div>
+              <div class="progress-track"><span style="width:72%"></span></div>
+              <p>Complete 8 more no-dispute jobs for Platinum review.</p>
+            </div>
+
+            <div class="app-metric-grid">
+              <article><span>Today</span><strong>Rs 1,850</strong></article>
+              <article><span>Active job</span><strong>Painter</strong></article>
+            </div>
+
+            <div class="active-status">
+              <span class="status-dot"></span>
+              <div><strong>Salt Lake job in progress</strong><p>Customer waiting for photo log</p></div>
+            </div>
+
+            <div class="quick-actions">
+              <button class="app-action primary" type="button">Find jobs</button>
+              <button class="app-action danger" type="button">SOS</button>
+            </div>
+          </section>
+
+          <section class="app-screen" data-app-screen="worker-rank">
+            <div class="screen-header">
+              <span class="mini-icon">TS</span>
+              <div>
+                <h1>Rank & profile</h1>
+                <p>Trust score, badges, certifications</p>
+              </div>
+            </div>
+
+            <div class="trust-meter">
+              <span>Trust score</span>
+              <strong>92</strong>
+              <div class="progress-track"><span style="width:92%"></span></div>
+            </div>
+
+            <div class="mobile-rank-ladder">
+              <span class="bronze">Bronze</span>
+              <span class="silver">Silver</span>
+              <span class="gold is-current">Gold</span>
+              <span class="platinum">Platinum</span>
+            </div>
+
+            <div class="profile-stats">
+              <article><strong>156</strong><span>jobs done</span></article>
+              <article><strong>4.9</strong><span>rating</span></article>
+              <article><strong>18</strong><span>months</span></article>
+            </div>
+
+            <div class="badge-list">
+              <span>50 Jobs Done</span>
+              <span>No-Dispute Streak</span>
+              <span>Top Painter Kolkata</span>
+            </div>
+
+            <div class="cert-list">
+              <strong>Skill certifications</strong>
+              <p>Interior painting | Damp repair | Ladder safety</p>
+            </div>
+          </section>
+
+          <section class="app-screen" data-app-screen="worker-feed">
+            <div class="screen-header">
+              <span class="mini-icon">JOB</span>
+              <div>
+                <h1>Nearby jobs</h1>
+                <p>Matched to skill and rank</p>
+              </div>
+            </div>
+
+            <div class="filter-row">
+              <select aria-label="Skill filter"><option>Painter</option><option>Carpenter</option><option>Plumber</option></select>
+              <select aria-label="Distance filter"><option>Under 5 km</option><option>Under 10 km</option></select>
+            </div>
+
+            <div class="mobile-job-list">
+              <article>
+                <span class="rank-badge gold">Gold</span>
+                <h2>Apartment repaint</h2>
+                <p>1.8 km | Rs 2,800 | 3 hours</p>
+                <button type="button">Apply</button>
+              </article>
+              <article>
+                <span class="rank-badge silver">Silver+</span>
+                <h2>Waterproof patch</h2>
+                <p>3.4 km | Rs 1,600 | 2 hours</p>
+                <button type="button">Apply</button>
+              </article>
+              <article>
+                <span class="rank-badge platinum">Platinum</span>
+                <h2>Retail shop finish</h2>
+                <p>5.2 km | Rs 4,200 | 5 hours</p>
+                <button type="button">Apply</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="app-screen" data-app-screen="worker-wallet">
+            <div class="screen-header">
+              <span class="mini-icon">UPI</span>
+              <div>
+                <h1>Payment wallet</h1>
+                <p>Escrow and UPI withdrawals</p>
+              </div>
+            </div>
+
+            <div class="wallet-hero">
+              <span>This week</span>
+              <strong>Rs 18,420</strong>
+              <p>Rs 4,200 pending escrow</p>
+            </div>
+
+            <div class="app-metric-grid">
+              <article><span>This month</span><strong>Rs 63,800</strong></article>
+              <article><span>Released</span><strong>96%</strong></article>
+            </div>
+
+            <button class="app-action primary" type="button">Withdraw to UPI</button>
+
+            <div class="transaction-list">
+              <article><strong>Wall repaint</strong><span>Released | Rs 2,800</span></article>
+              <article><strong>Damp repair</strong><span>Pending | Rs 1,600</span></article>
+              <article><strong>Shop shutter</strong><span>Escrow locked | Rs 4,200</span></article>
+            </div>
+          </section>
+
+          <section class="app-screen" data-app-screen="customer-home">
+            <div class="screen-header">
+              <span class="mini-icon">SR</span>
+              <div>
+                <h1>Find help</h1>
+                <p>Verified workers nearby</p>
+              </div>
+            </div>
+
+            <label class="search-field">
+              <span>What service do you need?</span>
+              <input type="search" placeholder="Plumber, electrician, maid">
+            </label>
+
+            <button class="app-action danger large-sos" type="button">SOS emergency dispatch</button>
+            <button class="app-action primary" type="button">Planned job</button>
+
+            <div class="recent-bookings">
+              <h2>Recent bookings</h2>
+              <article><strong>Rahim Khan</strong><span>Plumber | 5 stars | Rebook</span></article>
+              <article><strong>Lata Mondal</strong><span>Maid | Monthly cleaning</span></article>
+            </div>
+          </section>
+
+          <section class="app-screen" data-app-screen="customer-discovery">
+            <div class="screen-header">
+              <span class="mini-icon">MAP</span>
+              <div>
+                <h1>Verified workers</h1>
+                <p>Ranked by trust and distance</p>
+              </div>
+            </div>
+
+            <div class="filter-row wrap">
+              <button type="button">Gold+</button>
+              <button type="button">Painter</button>
+              <button type="button">Woman</button>
+              <button type="button">3 km</button>
+            </div>
+
+            <div class="worker-card-list">
+              <article>
+                <img src="assets/worker-sushila.png" alt="Sushila Devi">
+                <div><h2>Sushila Devi</h2><p>Painter | Gold | 4.9 | 1.8 km</p><span>Rs 420/hr</span></div>
+                <button type="button">Book</button>
+              </article>
+              <article>
+                <img src="assets/worker-amar.png" alt="Amar Singh">
+                <div><h2>Amar Singh</h2><p>Carpenter | Silver | 4.7 | 2.3 km</p><span>Rs 520/hr</span></div>
+                <button type="button">Book</button>
+              </article>
+              <article>
+                <img src="assets/worker-lata.png" alt="Lata Mondal">
+                <div><h2>Lata Mondal</h2><p>Maid | Platinum | 5.0 | 2.9 km</p><span>Rs 260/hr</span></div>
+                <button type="button">Book</button>
+              </article>
+            </div>
+          </section>
+
+          <section class="app-screen" data-app-screen="customer-booking">
+            <div class="screen-header">
+              <span class="mini-icon">PAY</span>
+              <div>
+                <h1>Booking & payment</h1>
+                <p>Escrow release after job done</p>
+              </div>
+            </div>
+
+            <label class="app-field">
+              <span>Job description</span>
+              <textarea placeholder="Kitchen wall repaint and damp patch"></textarea>
+            </label>
+            <div class="two-fields">
+              <label class="app-field"><span>Date</span><input type="date"></label>
+              <label class="app-field"><span>Budget</span><input type="text" placeholder="Rs 2,800"></label>
+            </div>
+
+            <div class="escrow-box">
+              <span class="mini-icon">LOCK</span>
+              <strong>Pay to Nirman Shakti</strong>
+              <p>Released only after job done.</p>
+            </div>
+
+            <div class="payment-options">
+              <button class="is-active" type="button">UPI</button>
+              <button type="button">Card</button>
+            </div>
+            <button class="app-action primary" type="button">Lock escrow</button>
+          </section>
+
+          <section class="app-screen" data-app-screen="customer-tracking">
+            <div class="screen-header">
+              <span class="mini-icon">GPS</span>
+              <div>
+                <h1>Live tracking</h1>
+                <p>Worker arriving in 6 minutes</p>
+              </div>
+            </div>
+
+            <img class="mobile-map" src="assets/tracking-map.png" alt="Live map with worker location">
+
+            <div class="photo-log">
+              <strong>Photo log</strong>
+              <span>2 photos uploaded by worker</span>
+            </div>
+
+            <div class="quick-actions">
+              <button class="app-action secondary" type="button">Chat</button>
+              <button class="app-action primary" type="button">Confirm job done</button>
+            </div>
+
+            <button class="app-action danger" type="button">SOS</button>
+          </section>
+
+          <section class="app-screen" data-app-screen="customer-review">
+            <div class="screen-header">
+              <span class="mini-icon">STAR</span>
+              <div>
+                <h1>Rate work</h1>
+                <p>Your review improves reputation</p>
+              </div>
+            </div>
+
+            <div class="star-rating" aria-label="5 star rating">
+              <button type="button" aria-label="1 star">&#9733;</button>
+              <button type="button" aria-label="2 stars">&#9733;</button>
+              <button type="button" aria-label="3 stars">&#9733;</button>
+              <button type="button" aria-label="4 stars">&#9733;</button>
+              <button type="button" aria-label="5 stars">&#9733;</button>
+            </div>
+
+            <label class="app-field">
+              <span>Written review</span>
+              <textarea placeholder="Clean work, arrived on time, explained the repair."></textarea>
+            </label>
+
+            <div class="unlock-card">
+              <strong>Silver badge helped</strong>
+              <p>You helped this worker earn their Silver Badge.</p>
+            </div>
+
+            <button class="app-action primary" type="button">Submit review</button>
+          </section>
+        </div>
+
+        <nav class="mobile-bottom-nav" aria-label="App navigation">
+          <button type="button"><span>HOME</span></button>
+          <button type="button"><span>JOBS</span></button>
+          <button type="button"><span>RANK</span></button>
+          <button type="button"><span>PAY</span></button>
+        </nav>
+      </div>
+    </section>
+
+    <section class="prototype-notes">
+      <p class="eyebrow">Pilot snapshot</p>
+      <h1>Trust, income, and safety in one daily work app</h1>
+      <p>Verified profiles, ranked discovery, escrow payouts, and live job status keep the labour market accountable for both sides.</p>
+      <div class="mini-stat-row">
+        <span>24,862 workers</span>
+        <span>8,918 jobs today</span>
+        <span>96% escrow release</span>
+        <span>1.8% disputes</span>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
